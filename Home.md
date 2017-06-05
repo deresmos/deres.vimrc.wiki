@@ -110,6 +110,7 @@
 | SPC b n      | 次のバッファに移動         | bn                 |
 | SPC b N      | 前のバッファに移動         | bp                 |
 | SPC TAB      | １つ前のバッファと切り替え | b #                |
+| SPC b l      | バッファリストを表示する   | BuffergatorToggle  |
 
 ### P keybind
 | キーバインド  | 説明                                                | 実行コマンド                                  |
