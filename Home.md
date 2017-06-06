@@ -179,11 +179,10 @@
 | キーバインド | 説明                                   | 実行コマンド                  |
 | :--          | :--                                    | :--                           |
 | SPC g s      | Git status実行                         | Gstatus                       |
-| SPC g c      | Git commit実行                         | Gcommit                       |
 | SPC g d      | Git diff実行                           | Gdiff                         |
 | SPC g b      | Git blame実行                          | Gblame                        |
-| SPC g p      | Git push実行                           | Gpush                         |
-| SPC g m      | Merginal実行                           | Merginal                      |
+| SPC g m      | Magit実行                              | Magit                         |
+| SPC g c      | Merginal実行                           | MerginalToggle                |
 | SPC g l      | Git 履歴表示                           | Agit                          |
 | SPC g f      | Git ファイル履歴表示                   | AgitFile                      |
 | SPC g k      | 現在行より前での変更場所に移動         | GitGutterPrevHunk             |
